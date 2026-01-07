@@ -1,0 +1,64 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .rec1 {
+            background-color: black;
+            width: 100px;
+            height: 200px;
+            margin-top: 100px;
+            margin-left: 550px;
+            color: red;
+            border-radius: 10px; 
+        }
+
+        .rec2 {
+            background-color: black;
+            width: 25px;
+            height: 50px;
+            margin-top: -1px;
+            margin-left: 585px;
+        }
+
+        .red, .yellow, .green {
+            width: 40px;
+            height: 40px;
+            border-radius: 20px; 
+            margin-left: 27px;
+            position: relative;
+            cursor: pointer; 
+            transition: box-shadow 0.3s ease;
+        }
+
+        .red {
+            background-color: red;
+            border: 1px red solid;
+            top: 25px;
+        }
+
+        .yellow {
+            background-color: yellow;
+            border: 1px yellow solid;
+            top: 35px;
+        }
+
+        .green {
+            background-color: green;
+            border: 1px green solid;
+            top: 45px;
+        }
+
+     
+        .red:hover {
+            box-shadow: 0 0 20px 5px red;
+        }
+
+        .yellow:hover {
+            box-shadow: 0 0 20px 5px yellow;
+        }
+
+        .green:hover {
+            box-shadow: 0 0 20px 5px green;
+        }
